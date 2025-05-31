@@ -9,8 +9,8 @@
 Associado a [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Microsoft Graph PowerShell](https://github.com/Wanderson304/Microsoft-Graph-PowerShell/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
-[Fundamentos do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-fundamentals/) - ... <br>
-[JSON - Introduction](https://www.w3schools.com/js/js_json_intro.asp) <br>
+[Fundamentos do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-fundamentals/) - OK <br>
+[JSON - Introduction](https://www.w3schools.com/js/js_json_intro.asp) - ... <br>
 [Manipulando JSON](https://www.dio.me/courses/manipulando-json) - [[Já está pago]] <br>
 [Desenvolva aplicativos com o Kit de ferramentas do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-toolkit/) <br>
 [Explorar os cenários do Microsoft Graph para o desenvolvimento do JavaScript](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-scenarios/) <br>
