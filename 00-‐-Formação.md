@@ -17,6 +17,7 @@ Associado a [Microsoft Graph PowerShell](https://github.com/Wanderson304/Microso
 
 **Outros**
 
+[Exemplo construindo um App com ??? usando JavaScript](https://learn.microsoft.com/en-us/graph/tutorials/javascript-app-only?tabs=aad) <br>
 [Se conectar Microsoft 365 com o Microsoft Graph PowerShell](https://learn.microsoft.com/pt-br/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide) <br>
 [Get-MgUser Filter Examples](https://www.easy365manager.com/get-mguser-filter-example/) <br>
 
