@@ -3,7 +3,8 @@
 [Doc Geral](https://learn.microsoft.com/en-us/graph/) <br>
 [Doc Técnica](https://learn.microsoft.com/en-us/graph/overview) <br>
 [Github](https://github.com/microsoftgraph) - [[TOP]]<br>
-[Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) - Editor On-line<br>
+[Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) - Editor On-line de consultas de API<br>
+[Adaptivecards](https://adaptivecards.microsoft.com/designer) - Customizações de cartões e templats<br>
 
 Associado a [PowerShell](https://github.com/Wanderson304/PowerShell/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Microsoft Graph PowerShell](https://github.com/Wanderson304/Microsoft-Graph-PowerShell/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
