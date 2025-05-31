@@ -13,4 +13,9 @@ Associado a [Microsoft Graph PowerShell](https://github.com/Wanderson304/Microso
 [JSON - Introduction](https://www.w3schools.com/js/js_json_intro.asp) <br>
 [Manipulando JSON](https://www.dio.me/courses/manipulando-json) - [[Já está pago]] <br>
 
+**Outros**
+
+[Se conectar Microsoft 365 com o Microsoft Graph PowerShell](https://learn.microsoft.com/pt-br/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide) <br>
+[Get-MgUser Filter Examples](https://www.easy365manager.com/get-mguser-filter-example/) <br>
+
 
