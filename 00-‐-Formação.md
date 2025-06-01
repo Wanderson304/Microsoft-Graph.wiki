@@ -2,6 +2,8 @@
 
 [Doc Geral](https://learn.microsoft.com/en-us/graph/) <br>
 [Doc Técnica](https://learn.microsoft.com/en-us/graph/overview) - ... <br>
+[Doc Padrões comuns de integração com o Microsoft Graph](https://learn.microsoft.com/en-us/graph/integration-patterns-overview) <br>
+
 [Github](https://github.com/microsoftgraph) - [[TOP]]<br>
 [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) - Editor On-line de consultas de API<br>
 [Adaptivecards](https://adaptivecards.microsoft.com/designer) - Customizações de cartões e templats<br>
