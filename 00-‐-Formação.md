@@ -1,7 +1,7 @@
 **Formação**
 
 [Doc Geral](https://learn.microsoft.com/en-us/graph/) <br>
-[Doc Técnica](https://learn.microsoft.com/en-us/graph/overview) - ... <br>
+[Doc Técnica](https://learn.microsoft.com/en-us/graph/overview) - Parei em Usuários que você pode alcançar <br>
 [Doc Padrões comuns de integração com o Microsoft Graph](https://learn.microsoft.com/en-us/graph/integration-patterns-overview) <br>
 
 [Github](https://github.com/microsoftgraph) - [[TOP]]<br>
