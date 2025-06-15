@@ -11,8 +11,8 @@ Associado a [Dev-NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/0-Forma
 
 [Fundamentos do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-fundamentals/) - OK <br>
 [JSON - Introduction](https://www.w3schools.com/js/js_json_intro.asp) - [[Base]] - OK <br>
-[Manipulando JSON](https://www.dio.me/courses/manipulando-json) - ... <br>
-[Desenvolva aplicativos com o Kit de ferramentas do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-toolkit/) <br>
+[Manipulando JSON](https://www.dio.me/courses/manipulando-json) - OK <br>
+[Desenvolva aplicativos com o Kit de ferramentas do Microsoft Graph](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-toolkit/) - [[BASE]]- ... <br>
 [Explorar os cenários do Microsoft Graph para o desenvolvimento do JavaScript](https://learn.microsoft.com/pt-br/training/paths/m365-msgraph-scenarios/) <br>
 [Exemplo construindo um App com App usando JavaScript](https://learn.microsoft.com/en-us/graph/tutorials/javascript-app-only?tabs=aad) <br>
 
