@@ -19,5 +19,6 @@ Associado a [Dev-NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/0-Forma
 **Outros**
 
 [Get-MgUser Filter Examples](https://www.easy365manager.com/get-mguser-filter-example/) <br>
+[Consumir API do MSGraph no Power Automate](https://www.youtube.com/watch?v=yGYmgY3OgXk) <br>
 
 
